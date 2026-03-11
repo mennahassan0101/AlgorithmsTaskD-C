@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\problem_name\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|solutionrelative:problem_name\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\problem_name\\fast_bounded_fib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|solutionrelative:problem_name\\fast_bounded_fib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\problem_name\\pnproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|solutionrelative:problem_name\\pnproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\problem_name\\helpers\\problembase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|solutionrelative:problem_name\\helpers\\problembase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\problem_name\\helpers\\iproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1119DE-3E7E-47F7-B32C-C8A9B28EA6CD}|PROBLEM_NAME\\ProblemName.csproj|solutionrelative:problem_name\\helpers\\iproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FAST_BOUNDED_FIB.cs",
+              "DocumentMoniker": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\FAST_BOUNDED_FIB.cs",
+              "RelativeDocumentMoniker": "PROBLEM_NAME\\FAST_BOUNDED_FIB.cs",
+              "ToolTip": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\FAST_BOUNDED_FIB.cs",
+              "RelativeToolTip": "PROBLEM_NAME\\FAST_BOUNDED_FIB.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAA1wB0AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-02T13:42:49.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProblemBase.cs",
+              "DocumentMoniker": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Helpers\\ProblemBase.cs",
+              "RelativeDocumentMoniker": "PROBLEM_NAME\\Helpers\\ProblemBase.cs",
+              "ToolTip": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Helpers\\ProblemBase.cs",
+              "RelativeToolTip": "PROBLEM_NAME\\Helpers\\ProblemBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-02T13:42:49.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProblem.cs",
+              "DocumentMoniker": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Helpers\\IProblem.cs",
+              "RelativeDocumentMoniker": "PROBLEM_NAME\\Helpers\\IProblem.cs",
+              "ToolTip": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Helpers\\IProblem.cs",
+              "RelativeToolTip": "PROBLEM_NAME\\Helpers\\IProblem.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwA0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-02T13:42:49.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PNProblem.cs",
+              "DocumentMoniker": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\PNProblem.cs",
+              "RelativeDocumentMoniker": "PROBLEM_NAME\\PNProblem.cs",
+              "ToolTip": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\PNProblem.cs",
+              "RelativeToolTip": "PROBLEM_NAME\\PNProblem.cs",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAUwGYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-02T13:42:49.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Program.cs",
+              "RelativeDocumentMoniker": "PROBLEM_NAME\\Program.cs",
+              "ToolTip": "D:\\FCIS\\ALG\u0027[24]\\1 ASS2 PREPARATION\\2 Fast Bounded Fib\\[TEMPLATE \u0026 EXAMPLE]\\[SOLUTION]\\PROBLEM_NAME\\Program.cs",
+              "RelativeToolTip": "PROBLEM_NAME\\Program.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAA6wB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-02T13:42:50.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
